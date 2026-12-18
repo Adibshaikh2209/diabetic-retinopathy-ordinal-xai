@@ -1,0 +1,9 @@
+torch
+torchvision
+timm
+gradio
+google-generativeai
+grad-cam
+opencv-python
+numpy
+Pillow

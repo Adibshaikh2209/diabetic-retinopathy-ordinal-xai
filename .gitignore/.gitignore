@@ -1,0 +1,27 @@
+# Local virtual environment & config
+dr_env/
+pyvenv.cfg
+.venv/
+
+# Hide older app versions and duplicates
+aap_DR1.py
+app_DR.py
+app_DR2.py
+app_DR2v2.py
+app_DR2v3.py
+
+# Hide large model weights / pickles
+*.pkl
+*.pth
+*.pt
+*.safetensors
+
+# Hide raw training images/data folders if any are in here
+train_images/
+*.csv
+
+# Hide Python, secrets & OS cache files
+__pycache__/
+*.pyc
+.env
+.vscode/

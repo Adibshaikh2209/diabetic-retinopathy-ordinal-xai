@@ -61,32 +61,21 @@ The dataset is partitioned using a stratified **70 / 10 / 20** split (**2,563** 
 ## Quick Start
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Adibshaikh2209/diabetic-retinopathy-ordinal-xai.git](https://github.com/Adibshaikh2209/diabetic-retinopathy-ordinal-xai.git)
+   git clone https://github.com/Adibshaikh2209/diabetic-retinopathy-ordinal-xai.git
    cd diabetic-retinopathy-ordinal-xai
-
-```
-
+   ```
 2. Install dependencies:
-```bash
-pip install -r requirements_dr.txt
-
-```
-
-
+   ```bash
+   pip install -r requirements_dr.txt
+   ```
 3. *(Optional)* Set your Gemini API key for live conversational follow-ups (otherwise the app falls back cleanly to offline reporting):
-```bash
-set GEMINI_API_KEY=your_api_key_here
-
-```
-
-
+   ```bash
+   set GEMINI_API_KEY=your_api_key_here
+   ```
 4. Place the trained model weights (`dr_model.pkl`) in the project directory and run the app:
-```bash
-python app_DR2v2_.py
-
-```
-
-
+   ```bash
+   python app_DR2v2_.py
+   ```
 
 ## Repository Contents
 
